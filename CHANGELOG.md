@@ -4,6 +4,10 @@ All notable changes to this project will be documented in this file.
 
 ## Unreleased
 
+- Fix handling of countries with no postal codes such as Qatar and Côte d'Ivoire.
+- Fix or add regexes for the following countries with optional postal codes: Burkina Faso, Somalia, Tonga, Tuvalu, Uganda, and the US Minor Outlying Islands.
+- Standardize `nil` handling in postal code validator between countries with no regexes and countries with a regex that allows empty codes.
+
 ## 0.7.1
 
 - Fix the United Kingdom (GB, UK) postcode pattern to anchor both alternatives. `\A` only applied to `GIR 0AA` and `\z` only to the regular form, so strings like `hello SW1A 2AA` or `GIR 0AA, London` were accepted — fixes #76. Thanks to ~ @bardrop
