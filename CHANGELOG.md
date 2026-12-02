@@ -4,9 +4,13 @@ All notable changes to this project will be documented in this file.
 
 ## Unreleased
 
+## 0.8.0
+
+**Heads up:** This release changes which postcodes pass for some countries. The 50 countries without a postal system, such as Qatar (QA) and Côte d'Ivoire (CI), now accept any value, blank included; before, most of them required at least three letters or digits. Somalia (SO), Tonga (TO) and the US Minor Outlying Islands (UM) now accept blank or a well-formed code only, where they used to accept any three letters or digits.
+
 - Document and consistently handle 50 countries with no postal codes, such as Qatar and Côte d'Ivoire. Thanks to ~ @johncurtislynch
 - Update or add regexes for the following countries with optional postal codes: Somalia, Tonga, and the US Minor Outlying Islands. Thanks to ~ @johncurtislynch
-- Standardize `nil` handling in postal code validator between countries with no regexes and countries with a regex that allows empty codes. This also fixes an issue where `ValidatesZipcode.valid?(96898, 'US')` would raise `TypeError`.  Thanks to ~ @johncurtislynch
+- Standardize `nil` handling in postal code validator between countries with no regexes and countries with a regex that allows empty codes. This also fixes an issue where `ValidatesZipcode.valid?(96898, 'US')` would raise `TypeError`. Thanks to ~ @johncurtislynch
 - Accept the current postcode formats of Iran (IR, 10 digits such as `11936-12345`), Taiwan (TW, 3+3 digits such as `106314`) and Vietnam (VN, 5 digits such as `70010`). Older forms stay valid. Thanks to ~ @bardrop
 
 ## 0.7.1
