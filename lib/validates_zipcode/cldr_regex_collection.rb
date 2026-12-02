@@ -161,7 +161,7 @@ module ValidatesZipcode
       GY: /\A([A-Z\d\s]){3,}\z/i,
       HN: /\A([A-Z]{2}|\d{1})\d{4}\z/i,
       IO: /\A\d{5}\z/,
-      IR: /\A\d{5}\z/,
+      IR: /\A\d{5}(-?\d{5})?\z/,
       JP: /\A\d{3}-?\d{4}\z/,
       # Jamaica has no postcode system.However, for Kingston, there are one- and two-digit sector codes.
       # On February 12, 2007 it was announced: "POST CODE PROJECT SUSPENDED INDEFINITELY"
@@ -196,14 +196,14 @@ module ValidatesZipcode
       TZ: /\A([A-Z\d\s]){3,}\z/i,
       TT: /\A\d{6}\z/,
       TV: /\A(?:TUV ?\d{3}|0{4,5})?\z/i,
-      TW: /\A\d{3}(\d{2})?\z/,
+      TW: /\A\d{3}(\d{2,3})?\z/,
       UG: /\A(?:\d{5}|0000)?\z/,
       UM: /\A(?:\d{5}(?:[ -]\d{4})?|0000)?\z/,
       UY: /\A([A-Z\d\s]){3,}\z/i,
       VC: /\A(VC)\d{4}\z/i,
       VI: /\A\d{5}\z/,
       VG: /\A([A-Z\d\s]){3,}\z/i,
-      VN: /\A\d{6}\z/,
+      VN: /\A\d{5,6}\z/,
       WS: /\A([A-Z\d\s]){3,}\z/i
     }.freeze
 
