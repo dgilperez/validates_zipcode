@@ -8,6 +8,7 @@ module ValidatesZipcode
       AO: 'Angola',
       AQ: 'Antarctica',
       AW: 'Aruba',
+      BF: 'Burkina Faso',
       BI: 'Burundi',
       BJ: 'Benin',
       BO: 'Bolivia',
@@ -47,6 +48,8 @@ module ValidatesZipcode
       TD: 'Chad',
       TG: 'Togo',
       TK: 'Tokelau',
+      TV: 'Tuvalu',
+      UG: 'Uganda',
       VU: 'Vanuatu',
       YE: 'Yemen',
       ZW: 'Zimbabwe'

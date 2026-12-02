@@ -116,8 +116,10 @@ describe ValidatesZipcode, '.valid?' do
 
   context 'with nil zipcodes' do
     it 'accepts nil for optional postcodes and rejects it for required postcodes' do
-      expect(ValidatesZipcode.valid?(nil, 'TV')).to eq(true)
-      expect(ValidatesZipcode.valid?(nil, 'US')).to eq(false)
+      optional_country_code = 'TO'
+      required_country_code = 'US'
+      expect(ValidatesZipcode.valid?(nil, optional_country_code)).to eq(true)
+      expect(ValidatesZipcode.valid?(nil, required_country_code)).to eq(false)
     end
   end
 

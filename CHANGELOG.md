@@ -4,9 +4,9 @@ All notable changes to this project will be documented in this file.
 
 ## Unreleased
 
-- Fix handling of countries with no postal codes such as Qatar and Côte d'Ivoire.
-- Fix or add regexes for the following countries with optional postal codes: Burkina Faso, Somalia, Tonga, Tuvalu, Uganda, and the US Minor Outlying Islands.
-- Standardize `nil` handling in postal code validator between countries with no regexes and countries with a regex that allows empty codes.
+- Document and consistently handle 50 countries with no postal codes, such as Qatar and Côte d'Ivoire. Thanks to ~ @johncurtislynch
+- Update or add regexes for the following countries with optional postal codes: Somalia, Tonga, and the US Minor Outlying Islands. Thanks to ~ @johncurtislynch
+- Standardize `nil` handling in postal code validator between countries with no regexes and countries with a regex that allows empty codes. This also fixes an issue where `ValidatesZipcode.valid?(96898, 'US')` would raise `TypeError`.  Thanks to ~ @johncurtislynch
 - Accept the current postcode formats of Iran (IR, 10 digits such as `11936-12345`), Taiwan (TW, 3+3 digits such as `106314`) and Vietnam (VN, 5 digits such as `70010`). Older forms stay valid. Thanks to ~ @bardrop
 
 ## 0.7.1
