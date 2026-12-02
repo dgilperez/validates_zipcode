@@ -1493,22 +1493,6 @@ TEST_DATA = {
       '1234'
     ]
   },
-  CK: {
-    valid: %w[
-      7113
-      2566
-      6261
-      7113
-    ],
-    invalid: [
-      nil,
-      '',
-      'invalid_zip',
-      '12345',
-      '1234-1234',
-      'D0D0D0'
-    ]
-  },
   RS: {
     valid: %w[
       07113
@@ -2072,108 +2056,6 @@ TEST_DATA = {
       'D0D0D0'
     ]
   },
-  AG: {
-    valid: %w[
-      42511
-      AZ42511
-      XY12Z
-      A12
-      123
-      ABC
-    ],
-    invalid: [
-      nil,
-      '',
-      'invalid_zip',
-      'AB',
-      '12'
-    ]
-  },
-  AO: {
-    valid: %w[
-      42511
-      AZ42511
-      XY12Z
-      A12
-      123
-      ABC
-    ],
-    invalid: [
-      nil,
-      '',
-      'invalid_zip',
-      'AB',
-      '12'
-    ]
-  },
-  BF: {
-    valid: %w[
-      42511
-      AZ42511
-      XY12Z
-      A12
-      123
-      ABC
-    ],
-    invalid: [
-      nil,
-      '',
-      'invalid_zip',
-      'AB',
-      '12'
-    ]
-  },
-  BI: {
-    valid: %w[
-      42511
-      AZ42511
-      XY12Z
-      A12
-      123
-      ABC
-    ],
-    invalid: [
-      nil,
-      '',
-      'invalid_zip',
-      'AB',
-      '12'
-    ]
-  },
-  BS: {
-    valid: %w[
-      42511
-      AZ42511
-      XY12Z
-      A12
-      123
-      ABC
-    ],
-    invalid: [
-      nil,
-      '',
-      'invalid_zip',
-      'AB',
-      '12'
-    ]
-  },
-  BZ: {
-    valid: %w[
-      42511
-      AZ42511
-      XY12Z
-      A12
-      123
-      ABC
-    ],
-    invalid: [
-      nil,
-      '',
-      'invalid_zip',
-      'AB',
-      '12'
-    ]
-  },
   BR: {
     valid: %w[
       58397-000
@@ -2191,23 +2073,6 @@ TEST_DATA = {
       '12345'
     ]
   },
-  BJ: {
-    valid: %w[
-      42511
-      AZ42511
-      XY12Z
-      A12
-      123
-      ABC
-    ],
-    invalid: [
-      nil,
-      '',
-      'invalid_zip',
-      'AB',
-      '12'
-    ]
-  },
   BT: {
     valid: %w[
       07113
@@ -2221,91 +2086,6 @@ TEST_DATA = {
       '1234',
       '12345-12345',
       'D0D0D0'
-    ]
-  },
-  BQ: {
-    valid: %w[
-      42511
-      AZ42511
-      XY12Z
-      A12
-      123
-      ABC
-    ],
-    invalid: [
-      nil,
-      '',
-      'invalid_zip',
-      'AB',
-      '12'
-    ]
-  },
-  BW: {
-    valid: %w[
-      42511
-      AZ42511
-      XY12Z
-      A12
-      123
-      ABC
-    ],
-    invalid: [
-      nil,
-      '',
-      'invalid_zip',
-      'AB',
-      '12'
-    ]
-  },
-  CF: {
-    valid: %w[
-      42511
-      AZ42511
-      XY12Z
-      A12
-      123
-      ABC
-    ],
-    invalid: [
-      nil,
-      '',
-      'invalid_zip',
-      'AB',
-      '12'
-    ]
-  },
-  CG: {
-    valid: %w[
-      42511
-      AZ42511
-      XY12Z
-      A12
-      123
-      ABC
-    ],
-    invalid: [
-      nil,
-      '',
-      'invalid_zip',
-      'AB',
-      '12'
-    ]
-  },
-  CI: {
-    valid: %w[
-      42511
-      AZ42511
-      XY12Z
-      A12
-      123
-      ABC
-    ],
-    invalid: [
-      nil,
-      '',
-      'invalid_zip',
-      'AB',
-      '12'
     ]
   },
   CO: {
@@ -2355,41 +2135,7 @@ TEST_DATA = {
       'D0D0D0'
     ]
   },
-  KM: {
-    valid: %w[
-      42511
-      AZ42511
-      XY12Z
-      A12
-      123
-      ABC
-    ],
-    invalid: [
-      nil,
-      '',
-      'invalid_zip',
-      'AB',
-      '12'
-    ]
-  },
   DJ: {
-    valid: %w[
-      42511
-      AZ42511
-      XY12Z
-      A12
-      123
-      ABC
-    ],
-    invalid: [
-      nil,
-      '',
-      'invalid_zip',
-      'AB',
-      '12'
-    ]
-  },
-  DM: {
     valid: %w[
       42511
       AZ42511
@@ -2423,23 +2169,6 @@ TEST_DATA = {
       '12'
     ]
   },
-  GQ: {
-    valid: %w[
-      42511
-      AZ42511
-      XY12Z
-      A12
-      123
-      ABC
-    ],
-    invalid: [
-      nil,
-      '',
-      'invalid_zip',
-      'AB',
-      '12'
-    ]
-  },
   EL: {
     valid: %w[
       07113
@@ -2453,40 +2182,6 @@ TEST_DATA = {
       '1234',
       '12345-12345',
       'D0D0D0'
-    ]
-  },
-  ER: {
-    valid: %w[
-      42511
-      AZ42511
-      XY12Z
-      A12
-      123
-      ABC
-    ],
-    invalid: [
-      nil,
-      '',
-      'invalid_zip',
-      'AB',
-      '12'
-    ]
-  },
-  FJ: {
-    valid: %w[
-      42511
-      AZ42511
-      XY12Z
-      A12
-      123
-      ABC
-    ],
-    invalid: [
-      nil,
-      '',
-      'invalid_zip',
-      'AB',
-      '12'
     ]
   },
   FR: {
@@ -2504,57 +2199,7 @@ TEST_DATA = {
       'D0D0D0'
     ]
   },
-  GA: {
-    valid: %w[
-      7113
-      2566
-      6261
-      7113
-    ],
-    invalid: [
-      nil,
-      '',
-      'invalid_zip',
-      '12345',
-      '1234-1234',
-      'D0D0D0'
-    ]
-  },
-  GD: {
-    valid: %w[
-      42511
-      AZ42511
-      XY12Z
-      A12
-      123
-      ABC
-    ],
-    invalid: [
-      nil,
-      '',
-      'invalid_zip',
-      'AB',
-      '12'
-    ]
-  },
   GH: {
-    valid: %w[
-      42511
-      AZ42511
-      XY12Z
-      A12
-      123
-      ABC
-    ],
-    invalid: [
-      nil,
-      '',
-      'invalid_zip',
-      'AB',
-      '12'
-    ]
-  },
-  GM: {
     valid: %w[
       42511
       AZ42511
@@ -2712,6 +2357,7 @@ TEST_DATA = {
       JMDWD31
       JMDCN91
       JMXYZ05
+      53562
     ]
   },
   KI: {
@@ -2749,23 +2395,6 @@ TEST_DATA = {
       'NK4702'
     ]
   },
-  KP: {
-    valid: %w[
-      123
-      ABC
-      12345678
-      123sd678
-    ],
-    invalid: [
-      nil,
-      '',
-      'invalid_zip',
-      '12',
-      'AB',
-      '123456789',
-      '12f3sd678'
-    ]
-  },
   LI: {
     valid: %w[
       7113
@@ -2796,21 +2425,6 @@ TEST_DATA = {
       'LV-123',
       'L-1234',
       '123'
-    ]
-  },
-  LY: {
-    valid: %w[
-      07113
-      02566
-      66261
-    ],
-    invalid: [
-      nil,
-      '',
-      'invalid_zip',
-      '1234',
-      '12345-12345',
-      'D0D0D0'
     ]
   },
   LT: {
@@ -2904,23 +2518,6 @@ TEST_DATA = {
       '1234',
       '12345-12345',
       'D0D0D0'
-    ]
-  },
-  MR: {
-    valid: %w[
-      42511
-      AZ42511
-      XY12Z
-      A12
-      123
-      ABC
-    ],
-    invalid: [
-      nil,
-      '',
-      'invalid_zip',
-      'AB',
-      '12'
     ]
   },
   MM: {
@@ -3080,57 +2677,6 @@ TEST_DATA = {
       'D0D0D0'
     ]
   },
-  QA: {
-    valid: %w[
-      42511
-      AZ42511
-      XY12Z
-      A12
-      123
-      ABC
-    ],
-    invalid: [
-      nil,
-      '',
-      'invalid_zip',
-      'AB',
-      '12'
-    ]
-  },
-  RW: {
-    valid: %w[
-      42511
-      AZ42511
-      XY12Z
-      A12
-      123
-      ABC
-    ],
-    invalid: [
-      nil,
-      '',
-      'invalid_zip',
-      'AB',
-      '12'
-    ]
-  },
-  SC: {
-    valid: %w[
-      42511
-      AZ42511
-      XY12Z
-      A12
-      123
-      ABC
-    ],
-    invalid: [
-      nil,
-      '',
-      'invalid_zip',
-      'AB',
-      '12'
-    ]
-  },
   SE: {
     valid: [
       '048 80',
@@ -3157,72 +2703,20 @@ TEST_DATA = {
       '120 00'
     ]
   },
-  SL: {
-    valid: %w[
-      42511
-      AZ42511
-      XY12Z
-      A12
-      123
-      ABC
-    ],
-    invalid: [
-      nil,
-      '',
-      'invalid_zip',
-      'AB',
-      '12'
-    ]
-  },
-  SB: {
-    valid: %w[
-      42511
-      AZ42511
-      XY12Z
-      A12
-      123
-      ABC
-    ],
-    invalid: [
-      nil,
-      '',
-      'invalid_zip',
-      'AB',
-      '12'
-    ]
-  },
-  SR: {
-    valid: %w[
-      42511
-      AZ42511
-      XY12Z
-      A12
-      123
-      ABC
-    ],
-    invalid: [
-      nil,
-      '',
-      'invalid_zip',
-      'AB',
-      '12'
-    ]
-  },
   SO: {
-    valid: %w[
-      42511
-      AZ42511
-      XY12Z
-      A12
-      123
-      ABC
-    ],
-    invalid: [
+    valid: [
       nil,
       '',
+      'JH09010',
+      'JH 09010',
+      'jh09010'
+    ],
+    invalid: [
       'invalid_zip',
-      'AB',
-      '12'
+      '53562',
+      'JH0901',
+      'JH090100',
+      'JH  09010'
     ]
   },
   SV: {
@@ -3257,102 +2751,27 @@ TEST_DATA = {
       'D0D0D0'
     ]
   },
-  ST: {
-    valid: %w[
-      42511
-      AZ42511
-      XY12Z
-      A12
-      123
-      ABC
-    ],
-    invalid: [
-      nil,
-      '',
-      'invalid_zip',
-      'AB',
-      '12'
-    ]
-  },
-  SY: {
-    valid: %w[
-      42511
-      AZ42511
-      XY12Z
-      A12
-      123
-      ABC
-    ],
-    invalid: [
-      nil,
-      '',
-      'invalid_zip',
-      'AB',
-      '12'
-    ]
-  },
-  SS: {
-    valid: %w[
-      07113
-      02566
-      66261
-    ],
-    invalid: [
-      nil,
-      '',
-      'invalid_zip',
-      '1234',
-      '12345-12345',
-      'D0D0D0'
-    ]
-  },
-  TD: {
-    valid: %w[
-      07113
-      02566
-      66261
-    ],
-    invalid: [
-      nil,
-      '',
-      'invalid_zip',
-      '1234',
-      '12345-12345',
-      'D0D0D0'
-    ]
-  },
-  TG: {
-    valid: %w[
-      42511
-      AZ42511
-      XY12Z
-      A12
-      123
-      ABC
-    ],
-    invalid: [
-      nil,
-      '',
-      'invalid_zip',
-      'AB',
-      '12'
-    ]
-  },
   TO: {
-    valid: %w[
-      42511
-      AZ42511
-      XY12Z
-      A12
-      123
-      ABC
-    ],
-    invalid: [
+    valid: [
       nil,
       '',
+      '103005004',
+      'PC103005004',
+      'PC 103005004',
+      'pc 103005004'
+    ],
+    invalid: [
       'invalid_zip',
-      'AB',
-      '12'
+      '53562',
+      '10300500',
+      '1030050040',
+      'AB 103005004',
+      'PC  103005004',
+      'PC 703005004',
+      'PC 803005004',
+      'PC 903005004',
+      'PC 003005004',
+      'PC'
     ]
   },
   TZ: {
@@ -3402,38 +2821,22 @@ TEST_DATA = {
       '1063145'
     ]
   },
-  UG: {
-    valid: %w[
-      42511
-      AZ42511
-      XY12Z
-      A12
-      123
-      ABC
-    ],
-    invalid: [
-      nil,
-      '',
-      'invalid_zip',
-      'AB',
-      '12'
-    ]
-  },
   UM: {
-    valid: %w[
-      42511
-      AZ42511
-      XY12Z
-      A12
-      123
-      ABC
-    ],
-    invalid: [
+    valid: [
       nil,
       '',
+      96_898,
+      '96898',
+      '96898-9997',
+      '96898 9997'
+    ],
+    invalid: [
       'invalid_zip',
-      'AB',
-      '12'
+      '1234',
+      '12345-12345',
+      'D0D0D0',
+      '12345-123456',
+      '12345 123456'
     ]
   },
   UY: {
@@ -3519,58 +2922,7 @@ TEST_DATA = {
       'D0D0D0'
     ]
   },
-  VU: {
-    valid: %w[
-      42511
-      AZ42511
-      XY12Z
-      A12
-      123
-      ABC
-    ],
-    invalid: [
-      nil,
-      '',
-      'invalid_zip',
-      'AB',
-      '12'
-    ]
-  },
   WS: {
-    valid: %w[
-      42511
-      AZ42511
-      XY12Z
-      A12
-      123
-      ABC
-    ],
-    invalid: [
-      nil,
-      '',
-      'invalid_zip',
-      'AB',
-      '12'
-    ]
-  },
-  YE: {
-    valid: %w[
-      42511
-      AZ42511
-      XY12Z
-      A12
-      123
-      ABC
-    ],
-    invalid: [
-      nil,
-      '',
-      'invalid_zip',
-      'AB',
-      '12'
-    ]
-  },
-  ZW: {
     valid: %w[
       42511
       AZ42511

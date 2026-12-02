@@ -41,6 +41,19 @@ describe ValidatesZipcode, '#validate_each' do
     end
   end
 
+  context 'countries without postcodes' do
+    ValidatesZipcode::CldrRegexpCollection::COUNTRIES_WITHOUT_POSTCODES.each_key do |country_code|
+      it "accepts a blank zipcode for #{country_code}" do
+        zipcode_should_be_valid(build_record('', country_code))
+      end
+
+      it "has no zipcode regex or fixture for #{country_code}" do
+        expect(ValidatesZipcode::CldrRegexpCollection::ZIPCODES_REGEX).not_to have_key(country_code)
+        expect(TEST_DATA).not_to have_key(country_code)
+      end
+    end
+  end
+
   context 'Excluded existing country code' do
     context 'Panama' do
       it 'validates with a valid zipcode' do
@@ -98,6 +111,15 @@ describe ValidatesZipcode, '.valid?' do
 
     it "is true with an excluded country code -  we don't want those to fail and nil is hairy" do
       expect(ValidatesZipcode.valid?('XXXX!!!XXXX', 'PA', excluded_country_codes: %w[PA])).to eq(true)
+    end
+  end
+
+  context 'with nil zipcodes' do
+    it 'accepts nil for optional postcodes and rejects it for required postcodes' do
+      optional_country_code = 'TO'
+      required_country_code = 'US'
+      expect(ValidatesZipcode.valid?(nil, optional_country_code)).to eq(true)
+      expect(ValidatesZipcode.valid?(nil, required_country_code)).to eq(false)
     end
   end
 
