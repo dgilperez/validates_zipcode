@@ -2,7 +2,15 @@
 
 Adds zipcode / postal code validation support to Rails (ActiveModel), considering postal code formats for mostly every country.
 
-``ValidatesZipcode`` currently support **233 country codes**. Regex data taken from several sources, being the main source the [CLDR](http://unicode.org/cldr/trac/browser/tags/release-27-d05/common/supplemental/postalCodeData.xml) database (release 27, around 159). Any other country's postal code will validate without errors.
+``ValidatesZipcode`` supports **242 country codes**: 192 with a postal code pattern in [lib/validates_zipcode/cldr_regex_collection.rb](lib/validates_zipcode/cldr_regex_collection.rb), and 50 countries with no postal system, listed in [lib/validates_zipcode/countries_without_postcodes.rb](lib/validates_zipcode/countries_without_postcodes.rb). The patterns started from the [CLDR](http://unicode.org/cldr/trac/browser/tags/release-27-d05/common/supplemental/postalCodeData.xml) postal code data (release 27, around 159 countries) and have been updated since. See [CHANGELOG.md](CHANGELOG.md) for the changes in each release.
+
+**Countries without postal codes.** The 50 countries with no postal system, such as Qatar (QA) and Côte d'Ivoire (CI), accept any value, blank and `nil` included.
+
+Lebanon (LB), Jamaica (JM), Somalia (SO), Tonga (TO) and the US Minor Outlying Islands (UM) have an optional postal code: they accept blank, `nil`, or a well-formed code, and reject anything else.
+
+**Unknown or malformed country codes.** A country code of two ASCII letters that is in neither list, such as `ZZ`, still validates without errors. A country code that is not exactly two ASCII letters, such as `UKXXXXX`, `USA`, `U`, `12` or an empty string, returns `false` (since 0.6.0).
+
+**Recent changes.** Since 0.6.0: a malformed country code returns `false` instead of `true` (0.6.0); Nigeria (NG) accepts its 11-character digital postcode and Moldova (MD) the `MD-####` form (0.7.0); the GB/UK pattern is anchored at both ends, so `hello SW1A 2AA` no longer passes (0.7.1); the 50 countries without postal codes and the optional codes of SO, TO and UM behave as described above, and Iran (IR, 10 digits), Taiwan (TW, 3+3 digits) and Vietnam (VN, 5 digits) accept their current formats while older forms stay valid (0.8.0).
 
 ``ValidatesZipcode`` supports the Ruby and Rails versions that still receive security fixes: Ruby >= 3.3 and Rails (ActiveModel) >= 8.0. For older versions, use the v0.6 series (Rails >= 4.2, Ruby >= 2.4) or the v0.2 series (Rails 3.2, Ruby 1.9.3).
 
