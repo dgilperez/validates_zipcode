@@ -62,7 +62,7 @@ module ValidatesZipcode
       ID: /\A\d{5}\z/,
       IL: /\A(\d{5}|\d{7})\z/,
       JO: /\A\d{5}\z/,
-      KZ: /\A\d{6}\z/,
+      KZ: /\A(\d{6}|[A-Z]\d{2}[A-Z]\d[A-Z]\d)\z/i,
       KE: /\A\d{5}\z/,
       KW: /\A\d{5}\z/,
       LA: /\A\d{5}\z/,

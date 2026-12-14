@@ -4,6 +4,8 @@ All notable changes to this project will be documented in this file.
 
 ## Unreleased
 
+- Accept Kazakhstan's (KZ) 7-character postcode, such as `Z00Y5M3` (a letter, two digits, then letter, digit, letter, digit), alongside the 6-digit code. Thanks to ~ @bardrop
+
 ## 0.8.0
 
 **Heads up:** This release changes which postcodes pass for some countries. The 50 countries without a postal system, such as Qatar (QA) and Côte d'Ivoire (CI), now accept any value, blank included; before, most of them required at least three letters or digits. Somalia (SO), Tonga (TO) and the US Minor Outlying Islands (UM) now accept blank or a well-formed code only, where they used to accept any three letters or digits.
