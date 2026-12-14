@@ -4,6 +4,8 @@ All notable changes to this project will be documented in this file.
 
 ## Unreleased
 
+## 0.8.1
+
 - Accept Kazakhstan's (KZ) 7-character postcode, such as `Z00Y5M3` (a letter, two digits, then letter, digit, letter, digit), alongside the 6-digit code. Thanks to ~ @bardrop
 
 ## 0.8.0
