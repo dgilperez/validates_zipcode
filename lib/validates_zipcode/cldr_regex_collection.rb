@@ -159,7 +159,7 @@ module ValidatesZipcode
       GR: /\A\d{3} ?\d{2}\z/,
       GY: /\A([A-Z\d\s]){3,}\z/i,
       HN: /\A([A-Z]{2}|\d{1})\d{4}\z/i,
-      IO: /\A\d{5}\z/,
+      IO: /\ABBND ?1ZZ\z/i,
       IR: /\A\d{5}(-?\d{5})?\z/,
       JP: /\A\d{3}-?\d{4}\z/,
       # Jamaica has no postcode system.However, for Kingston, there are one- and two-digit sector codes.
