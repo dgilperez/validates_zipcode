@@ -27,6 +27,13 @@ describe ValidatesZipcode::Formatter, '#format' do
     it { check_format('UK', 'CB224RG' => 'CB22 4RG') }
     it { check_format('UK', 'Sw1A 2aA' => 'SW1A 2AA') }
     it { check_format('GB', 'id11qd' => 'ID1 1QD') }
+
+    ['', '-', '1', '12'].each do |zipcode|
+      it "rejects #{zipcode.inspect} as invalid instead of raising IndexError" do
+        options = { zipcode: zipcode, country_alpha2: 'GB', format: true }
+        expect(ValidatesZipcode::Zipcode.new(options)).not_to be_valid
+      end
+    end
   end
 
   context 'US' do
@@ -42,6 +49,12 @@ describe ValidatesZipcode::Formatter, '#format' do
   context 'IO' do
     it { check_format('IO', 'bbnd1zz' => 'BBND 1ZZ') }
     it { check_format('IO', 'BBND 1ZZ' => 'BBND 1ZZ') }
+  end
+
+  context 'Crown dependencies' do
+    it { check_format('GG', 'gy11aa' => 'GY1 1AA') }
+    it { check_format('IM', 'im11aa' => 'IM1 1AA') }
+    it { check_format('JE', 'je23ab' => 'JE2 3AB') }
   end
 
   def check_format(country, formatting)
