@@ -39,6 +39,11 @@ describe ValidatesZipcode::Formatter, '#format' do
     it { check_format('MT', 'GZR1020' => 'GZR 1020') }
   end
 
+  context 'IO' do
+    it { check_format('IO', 'bbnd1zz' => 'BBND 1ZZ') }
+    it { check_format('IO', 'BBND 1ZZ' => 'BBND 1ZZ') }
+  end
+
   def check_format(country, formatting)
     from_zip, to_zip = formatting.first
     expect(ValidatesZipcode::Formatter.new(zipcode: from_zip, country_alpha2: country).format).to eq(to_zip)
