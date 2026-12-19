@@ -4,7 +4,7 @@ All notable changes to this project will be documented in this file.
 
 ## Unreleased
 
-- Fix the British Indian Ocean Territory (IO) postcode pattern: accept its UK-style postcode `BBND 1ZZ`, like the other British overseas territories (FK, GS, PN, SH, TC). The old pattern accepted any 5 digits and rejected `BBND 1ZZ`. Thanks to ~ @bardrop
+- Fix the British Indian Ocean Territory (IO) postcode pattern: accept its UK-style postcode `BBND 1ZZ`, like the other British overseas territories (FK, GS, PN, SH, TC). The old pattern accepted any 5 digits and rejected `BBND 1ZZ`. The formatter now handles IO too (`bbnd1zz` becomes `BBND 1ZZ`). Thanks to ~ @bardrop
 
 ## 0.8.1
 
