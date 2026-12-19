@@ -2300,18 +2300,20 @@ TEST_DATA = {
     ]
   },
   IO: {
-    valid: %w[
-      07113
-      02566
-      66261
+    valid: [
+      'BBND 1ZZ',
+      'BBND1ZZ',
+      'bbnd 1zz'
     ],
     invalid: [
       nil,
       '',
       'invalid_zip',
       '1234',
+      '12345',
       '12345-12345',
-      'D0D0D0'
+      'D0D0D0',
+      'XY1 5SJ'
     ]
   },
   IR: {

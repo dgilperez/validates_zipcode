@@ -4,6 +4,8 @@ All notable changes to this project will be documented in this file.
 
 ## Unreleased
 
+- Fix the British Indian Ocean Territory (IO) postcode pattern: accept its UK-style postcode `BBND 1ZZ`, like the other British overseas territories (FK, GS, PN, SH, TC). The old pattern accepted any 5 digits and rejected `BBND 1ZZ`. The formatter now handles IO too (`bbnd1zz` becomes `BBND 1ZZ`). Thanks to ~ @bardrop
+
 ## 0.8.1
 
 - Accept Kazakhstan's (KZ) 7-character postcode, such as `Z00Y5M3` (a letter, two digits, then letter, digit, letter, digit), alongside the 6-digit code. Thanks to ~ @bardrop

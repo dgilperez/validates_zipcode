@@ -22,6 +22,7 @@ module ValidatesZipcode
       MT: ->(z) { z.upcase.scan(WORD_CHAR_AND_DIGIT).insert(3, ' ').join },
       FK: :GB,
       GS: :GB,
+      IO: :GB,
       PN: :GB,
       SH: :GB,
       TC: :GB,
