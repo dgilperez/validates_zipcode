@@ -42,6 +42,13 @@ describe ValidatesZipcode::Formatter, '#format' do
     it { check_format('US', '22162 1010' => '22162-1010') }
   end
 
+  context 'US territories and freely associated states' do
+    it { check_format('AS', '967991234' => '96799-1234') }
+    it { check_format('MH', '96960 1234' => '96960-1234') }
+    it { check_format('PW', '96940 1234' => '96940-1234') }
+    it { check_format('VI', '008021222' => '00802-1222') }
+  end
+
   context 'MT' do
     it { check_format('MT', 'GZR1020' => 'GZR 1020') }
   end

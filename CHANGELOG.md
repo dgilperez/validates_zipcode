@@ -4,6 +4,8 @@ All notable changes to this project will be documented in this file.
 
 ## Unreleased
 
+- Accept ZIP+4 codes, such as `00802-1222`, for American Samoa (AS), the Marshall Islands (MH), Palau (PW) and the US Virgin Islands (VI), like the US, PR, FM, GU and MP patterns already do. The formatter now handles these four like the US (`00802 1222` becomes `00802-1222`). Thanks to ~ @bardrop
+
 ## 0.8.2
 
 - Fix the British Indian Ocean Territory (IO) postcode pattern: accept its UK-style postcode `BBND 1ZZ`, like the other British overseas territories (FK, GS, PN, SH, TC). The old pattern accepted any 5 digits and rejected `BBND 1ZZ`. The formatter now handles IO too (`bbnd1zz` becomes `BBND 1ZZ`). Thanks to ~ @bardrop
