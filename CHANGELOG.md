@@ -4,6 +4,8 @@ All notable changes to this project will be documented in this file.
 
 ## Unreleased
 
+## 0.8.3
+
 - Accept ZIP+4 codes, such as `00802-1222`, for American Samoa (AS), the Marshall Islands (MH), Palau (PW) and the US Virgin Islands (VI), like the US, PR, FM, GU and MP patterns already do. The formatter now handles these four like the US (`00802 1222` becomes `00802-1222`). Thanks to ~ @bardrop
 
 ## 0.8.2
