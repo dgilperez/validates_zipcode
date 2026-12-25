@@ -35,7 +35,11 @@ module ValidatesZipcode
         digits.insert(5, '-') if digits.count > 5
         digits.join
       },
-      PR: :US
+      PR: :US,
+      AS: :US,
+      MH: :US,
+      PW: :US,
+      VI: :US
     }.freeze
 
     def initialize(args = {})
