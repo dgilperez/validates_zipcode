@@ -201,7 +201,16 @@ module ValidatesZipcode
       VI: /\A\d{5}([ -]\d{4})?\z/,
       VG: /\A([A-Z\d\s]){3,}\z/i,
       VN: /\A\d{5,6}\z/,
-      WS: /\A([A-Z\d\s]){3,}\z/i
+      WS: /\A([A-Z\d\s]){3,}\z/i,
+      BL: /\A9[78][01]\d{2}\z/,
+      KY: /\AKY[1-3]-?\d{4}\z/i,
+      MF: /\A9[78][01]\d{2}\z/,
+      # Optional, so that blank values stay valid
+      AI: /\A(?:AI-?2640)?\z/i,
+      CD: /\A(?:\d{7})?\z/,
+      MS: /\A(?:MSR ?\d{4})?\z/i,
+      NU: /\A(?:9974)?\z/,
+      TL: /\A(?:TL ?\d{5})?\z/i
     }.freeze
 
     def regexp_for_country_alpha2(alpha2)

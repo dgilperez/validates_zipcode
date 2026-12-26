@@ -4,6 +4,10 @@ All notable changes to this project will be documented in this file.
 
 ## Unreleased
 
+- Add patterns for eight countries and territories that accepted any value
+  - Cayman Islands (KY, `KY1-1100`), Saint Barthélemy (BL, `97133`) and Saint Martin (MF, `97150`)
+  - Anguilla (AI, `AI-2640`), DR Congo (CD, `1004131`), Montserrat (MS, `MSR1110`), Niue (NU, `9974`) and Timor-Leste (TL, `TL10901`). The postcode is optional, so blank values stay valid
+
 ## 0.8.3
 
 - Accept ZIP+4 codes, such as `00802-1222`, for American Samoa (AS), the Marshall Islands (MH), Palau (PW) and the US Virgin Islands (VI), like the US, PR, FM, GU and MP patterns already do. The formatter now handles these four like the US (`00802 1222` becomes `00802-1222`). Thanks to ~ @bardrop
