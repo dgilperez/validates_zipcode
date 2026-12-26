@@ -2,11 +2,11 @@
 
 Adds zipcode / postal code validation support to Rails (ActiveModel), considering postal code formats for mostly every country.
 
-``ValidatesZipcode`` supports **242 country codes**: 192 with a postal code pattern in [lib/validates_zipcode/cldr_regex_collection.rb](lib/validates_zipcode/cldr_regex_collection.rb), and 50 countries with no postal system, listed in [lib/validates_zipcode/countries_without_postcodes.rb](lib/validates_zipcode/countries_without_postcodes.rb). The patterns started from the [CLDR](http://unicode.org/cldr/trac/browser/tags/release-27-d05/common/supplemental/postalCodeData.xml) postal code data (release 27, around 159 countries) and have been updated since. See [CHANGELOG.md](CHANGELOG.md) for the changes in each release.
+``ValidatesZipcode`` supports **250 country codes**: 200 with a postal code pattern in [lib/validates_zipcode/cldr_regex_collection.rb](lib/validates_zipcode/cldr_regex_collection.rb), and 50 countries with no postal system, listed in [lib/validates_zipcode/countries_without_postcodes.rb](lib/validates_zipcode/countries_without_postcodes.rb). The patterns started from the [CLDR](http://unicode.org/cldr/trac/browser/tags/release-27-d05/common/supplemental/postalCodeData.xml) postal code data (release 27, around 159 countries) and have been updated since. See [CHANGELOG.md](CHANGELOG.md) for the changes in each release.
 
 **Countries without postal codes.** The 50 countries with no postal system, such as Qatar (QA) and Côte d'Ivoire (CI), accept any value, blank and `nil` included.
 
-Lebanon (LB), Jamaica (JM), Somalia (SO), Tonga (TO) and the US Minor Outlying Islands (UM) have an optional postal code: they accept blank, `nil`, or a well-formed code, and reject anything else.
+Anguilla (AI), DR Congo (CD), Jamaica (JM), Lebanon (LB), Montserrat (MS), Niue (NU), Somalia (SO), Timor-Leste (TL), Tonga (TO) and the US Minor Outlying Islands (UM) have an optional postal code: they accept blank, `nil`, or a well-formed code, and reject anything else.
 
 **Unknown or malformed country codes.** A country code of two ASCII letters that is in neither list, such as `ZZ`, still validates without errors. A country code that is not exactly two ASCII letters, such as `UKXXXXX`, `USA`, `U`, `12` or an empty string, returns `false` (since 0.6.0).
 

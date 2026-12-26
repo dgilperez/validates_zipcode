@@ -2966,5 +2966,111 @@ TEST_DATA = {
       'AB',
       '12'
     ]
+  },
+  AI: {
+    valid: [
+      nil,
+      '',
+      'AI-2640',
+      'AI2640',
+      'ai-2640'
+    ],
+    invalid: %w[
+      invalid_zip
+      2640
+      AI-2641
+    ]
+  },
+  BL: {
+    valid: %w[
+      97133
+    ],
+    invalid: [
+      nil,
+      '',
+      'invalid_zip',
+      '12345',
+      '971330'
+    ]
+  },
+  CD: {
+    valid: [
+      nil,
+      '',
+      '1004131',
+      '3202011'
+    ],
+    invalid: %w[
+      invalid_zip
+      100413
+      10041311
+    ]
+  },
+  KY: {
+    valid: %w[
+      KY1-1100
+      KY1-1600
+      KY2-2101
+      KY3-2500
+      ky11100
+    ],
+    invalid: [
+      nil,
+      '',
+      'invalid_zip',
+      '1100',
+      'KY4-1100',
+      'KY1-110'
+    ]
+  },
+  MF: {
+    valid: %w[
+      97150
+    ],
+    invalid: [
+      nil,
+      '',
+      'invalid_zip',
+      '12345',
+      '971500'
+    ]
+  },
+  MS: {
+    valid: [
+      nil,
+      '',
+      'MSR1110',
+      'MSR 1350'
+    ],
+    invalid: %w[
+      invalid_zip
+      1110
+      MSR11100
+    ]
+  },
+  NU: {
+    valid: [
+      nil,
+      '',
+      '9974'
+    ],
+    invalid: %w[
+      invalid_zip
+      9975
+      99740
+    ]
+  },
+  TL: {
+    valid: [
+      nil,
+      '',
+      'TL10901',
+      'TL 42000'
+    ],
+    invalid: %w[
+      invalid_zip
+      10901
+      TL1090
+    ]
   }
 }.freeze
