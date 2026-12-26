@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 
 ## Unreleased
 
+- Accept the current postcodes of four countries. The older forms stay valid
+  - Afghanistan (AF): 6 digits, such as `100208`
+  - Ghana (GH): with dashes, such as `GT-372` and the digital address `GA-183-8164`
+  - Palestine (PS): `P` and 7 digits, such as `P6100154`
+  - Serbia (RS): 6 digits, such as `142515`
+
 ## 0.8.3
 
 - Accept ZIP+4 codes, such as `00802-1222`, for American Samoa (AS), the Marshall Islands (MH), Palau (PW) and the US Virgin Islands (VI), like the US, PR, FM, GU and MP patterns already do. The formatter now handles these four like the US (`00802 1222` becomes `00802-1222`). Thanks to ~ @bardrop
