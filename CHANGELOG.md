@@ -4,7 +4,9 @@ All notable changes to this project will be documented in this file.
 
 ## Unreleased
 
-- Accept the current postcodes of four countries. The older forms stay valid
+## 0.8.4
+
+- Accept the current postcodes of four countries. The older forms stay valid. Thanks to ~ @Ishaan3H
   - Afghanistan (AF): 6 digits, such as `100208`
   - Ghana (GH): with dashes, such as `GT-372` and the digital address `GA-183-8164`
   - Palestine (PS): `P` and 7 digits, such as `P6100154`
