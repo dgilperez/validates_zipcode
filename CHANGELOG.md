@@ -4,6 +4,10 @@ All notable changes to this project will be documented in this file.
 
 ## Unreleased
 
+- Add patterns for eight countries and territories that accepted any value
+  - Cayman Islands (KY, `KY1-1100`), Saint Barthélemy (BL, `97133`) and Saint Martin (MF, `97150`)
+  - Anguilla (AI, `AI-2640`), DR Congo (CD, `1004131`), Montserrat (MS, `MSR1110`), Niue (NU, `9974`) and Timor-Leste (TL, `TL10901`). The postcode is optional, so blank values stay valid
+
 ## 0.8.4
 
 - Accept the current postcodes of four countries. The older forms stay valid. Thanks to ~ @Ishaan3H
