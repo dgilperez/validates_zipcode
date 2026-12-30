@@ -4,7 +4,9 @@ All notable changes to this project will be documented in this file.
 
 ## Unreleased
 
-- Accept `96939` (Ngerulmud) for Palau (PW), next to `96940` (Koror)
+## 0.9.1
+
+- Accept `96939` (Ngerulmud) for Palau (PW), next to `96940` (Koror). Thanks to ~ @bardrop
 
 ## 0.9.0
 
