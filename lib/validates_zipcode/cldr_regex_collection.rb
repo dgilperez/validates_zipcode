@@ -132,7 +132,7 @@ module ValidatesZipcode
       PG: /\A\d{3}\z/,
       PM: /\A9[78]5\d{2}\z/,
       PN: /\APCRN ?1ZZ\z/i,
-      PW: /\A96940([ -]\d{4})?\z/,
+      PW: /\A(96939|96940)([ -]\d{4})?\z/,
       RE: /\A974\d{2}\z/,
       SH: /\A(ASCN|STHL|TDCU) ?1ZZ\z/i,
       SJ: /\A\d{4}\z/,

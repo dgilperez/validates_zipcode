@@ -4,6 +4,8 @@ All notable changes to this project will be documented in this file.
 
 ## Unreleased
 
+- Accept `96939` (Ngerulmud) for Palau (PW), next to `96940` (Koror)
+
 ## 0.9.0
 
 **Heads up:** This release changes which postcodes pass for eight countries and territories that used to accept any value: Anguilla (AI), Saint Barthélemy (BL), DR Congo (CD), the Cayman Islands (KY), Saint Martin (MF), Montserrat (MS), Niue (NU) and Timor-Leste (TL). Malformed codes are now invalid for all eight, and blank values are now invalid for BL, KY and MF.
