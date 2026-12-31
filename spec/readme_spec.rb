@@ -11,4 +11,11 @@ describe 'README' do
     expect(readme).to include("and #{without} countries with no postal system")
     expect(readme).to include("The #{without} countries with no postal system")
   end
+
+  it 'names every country whose postal code is optional' do
+    optional = ValidatesZipcode::CldrRegexpCollection::ZIPCODES_REGEX.select { |_, regex| regex.match?('') }.keys.map(&:to_s)
+    named = readme[/^(.+) have an optional postal code/, 1].scan(/\(([A-Z]{2})\)/).flatten
+
+    expect(named).to match_array(optional)
+  end
 end
